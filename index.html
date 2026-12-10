@@ -226,6 +226,50 @@ function icon(name, cls = '') {
 }
 window.icon = icon;
 </script>
+
+<style id="boblox-redesign-v2">
+:root{color-scheme:dark;--bx-bg:#090d18;--bx-panel:#111827;--bx-panel2:#172238;--bx-line:rgba(148,163,184,.16);--bx-text:#eef4ff;--bx-muted:#93a4bd;--bx-blue:#5b8cff;--bx-cyan:#39d5d0;--bx-radius:18px}
+html,body{background:var(--bx-bg);color:var(--bx-text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+#authScreen{background:radial-gradient(ellipse at 18% 15%,rgba(58,111,232,.28),transparent 38%),radial-gradient(ellipse at 85% 80%,rgba(38,190,184,.16),transparent 34%),#080d18}
+#authScreen .box{width:min(440px,92vw);padding:38px;background:linear-gradient(150deg,rgba(24,37,62,.97),rgba(12,19,33,.98));border:1px solid rgba(140,171,224,.2);border-radius:24px;box-shadow:0 28px 90px rgba(0,0,0,.48);backdrop-filter:blur(18px)}
+#authScreen h1{font-size:34px;letter-spacing:.08em;background:linear-gradient(100deg,#fff,#8ab5ff 65%,#5ce2d7);-webkit-background-clip:text;background-clip:text;color:transparent}
+#authScreen .sub{color:#9fb1cc;margin:10px 0 26px}
+#authScreen input{padding:14px 16px;background:#0b1425;border:1px solid #293b58;border-radius:12px;color:#f4f7ff;transition:border-color .18s,box-shadow .18s}
+#authScreen input:focus{border-color:#6b9cff;box-shadow:0 0 0 3px rgba(91,140,255,.16)}
+#authScreen button{padding:14px;border:0;border-radius:12px;background:linear-gradient(100deg,#477cf0,#477fe0 55%,#24aaa9);font-weight:750;letter-spacing:.02em;box-shadow:0 10px 28px rgba(60,111,231,.25)}
+#authScreen button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+#authScreen .switch{color:#9db8e9;margin-top:18px}
+#lobby{background:radial-gradient(ellipse at 75% 0%,rgba(47,87,160,.12),transparent 40%),#090e19}
+#lobbyHeader{height:auto;min-height:70px;padding:12px clamp(14px,3vw,38px);gap:18px;background:rgba(12,19,33,.92);border-bottom:1px solid var(--bx-line);backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(0,0,0,.18)}
+#lobbyHeader .logo{font-size:23px;letter-spacing:.08em}
+#lobbyHeader .logo span:last-child{color:var(--bx-cyan)}
+#lobbyHeader .nav{gap:5px}
+#lobbyHeader .nav-item{padding:10px 13px;border:1px solid transparent;border-radius:11px;color:#9aabc5;transition:background .18s,color .18s,border-color .18s}
+#lobbyHeader .nav-item:hover{background:#1a2942;border-color:#2b4268;color:white}
+#lobbyHeader .nav-item.active{background:linear-gradient(110deg,rgba(75,124,239,.24),rgba(42,183,184,.12));border-color:rgba(103,153,255,.32);color:#eaf2ff}
+#lobbyHeader .cash{padding:9px 12px;border:1px solid rgba(64,210,190,.22);border-radius:12px;background:rgba(34,171,157,.1);color:#75e6d6}
+#lobbyHeader .avatar-mini{border:2px solid #6c98f3;box-shadow:0 0 0 3px rgba(91,140,255,.12)}
+#lobbyHeader .logout{padding:9px 12px;border:1px solid var(--bx-line);border-radius:10px;background:#172238;color:#cbd7eb}
+#lobbyBody{padding:clamp(16px,3vw,38px);scrollbar-color:#34496c transparent}
+.page h2{font-size:clamp(21px,2.2vw,28px);letter-spacing:-.025em}
+.page .row-header{margin-bottom:22px}
+.page .btn-action{padding:11px 16px;border-radius:11px;background:linear-gradient(110deg,#477cf0,#3972dc);box-shadow:0 7px 18px rgba(54,106,220,.18)}
+.page .btn-action.green{background:linear-gradient(110deg,#169d91,#24b8a4)}
+.games-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px}
+.game-card{background:linear-gradient(155deg,#17243a,#111a2b);border:1px solid var(--bx-line);border-radius:17px;box-shadow:0 8px 26px rgba(0,0,0,.16);transition:transform .2s,border-color .2s,box-shadow .2s}
+.game-card:hover{transform:translateY(-5px);border-color:rgba(105,154,255,.45);box-shadow:0 18px 38px rgba(0,0,0,.3)}
+.game-card .thumb{height:150px;background:radial-gradient(circle at 30% 25%,rgba(94,159,255,.8),transparent 35%),linear-gradient(135deg,#233e72,#176d78 70%,#17243a)}
+.game-card .title{padding:13px 14px 7px;font-size:14px}
+.game-card .stats{padding:0 14px 14px;color:#9aabc5}
+#worldSearch{background:#101b2d!important;border:1px solid #2b3d5c!important;border-radius:12px!important;padding:11px 14px!important;color:#eef4ff!important}
+#worldSearch:focus{outline:none;border-color:#6b9cff!important;box-shadow:0 0 0 3px rgba(91,140,255,.13)}
+#lobbyBody input:not(#worldSearch),#lobbyBody select,#lobbyBody textarea{border-radius:10px}
+#lobbyBody button{transition:filter .18s,transform .18s}
+#lobbyBody button:hover{filter:brightness(1.08)}
+@media(max-width:900px){#lobbyHeader{align-items:flex-start;flex-wrap:wrap;padding:12px 14px;gap:10px}#lobbyHeader .logo{min-width:100%}#lobbyHeader .nav{order:3;flex-basis:100%;padding-bottom:2px}#lobbyHeader .user{position:absolute;right:14px;top:12px}#lobbyHeader .nav-item{padding:9px 11px}#lobbyBody{padding:16px}}
+@media(max-width:520px){#lobbyHeader .user .cash{display:none}#lobbyHeader .logout{padding:8px}#lobbyBody{padding:13px}.games-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.game-card .thumb{height:112px}.game-card .title{font-size:12px}}
+</style>
+
 </head>
 <body>
 
@@ -2993,10 +3037,15 @@ function spawnCharacter(player) {
 function updateCharacterMovement(dt) {
   if (!avatarBody || !avatarMesh || !avatarHumanoid) return;
 
+  // Frame-rate independent horizontal movement.
+  const step = Math.max(0.001, Math.min(Number(dt) || 1 / 60, 0.05));
   const forward = new THREE.Vector3(0, 0, -1).applyQuaternion(camera.quaternion);
-  forward.y = 0; forward.normalize();
+  forward.y = 0;
+  if (forward.lengthSq() > 0.0001) forward.normalize();
+
   const right = new THREE.Vector3(1, 0, 0).applyQuaternion(camera.quaternion);
-  right.y = 0; right.normalize();
+  right.y = 0;
+  if (right.lengthSq() > 0.0001) right.normalize();
 
   let mx = 0, mz = 0;
   if (keysPressed['KeyW'] || keysPressed['ArrowUp'])    { mx += forward.x; mz += forward.z; }
@@ -3004,22 +3053,42 @@ function updateCharacterMovement(dt) {
   if (keysPressed['KeyA'] || keysPressed['ArrowLeft'])  { mx -= right.x; mz -= right.z; }
   if (keysPressed['KeyD'] || keysPressed['ArrowRight']) { mx += right.x; mz += right.z; }
 
-  const ws = avatarHumanoid.WalkSpeed || 16;
-  if (mx !== 0 || mz !== 0) {
-    const len = Math.hypot(mx, mz);
-    avatarBody.velocity.x += ((mx / len) * ws - avatarBody.velocity.x) * 0.3;
-    avatarBody.velocity.z += ((mz / len) * ws - avatarBody.velocity.z) * 0.3;
+  const moving = Math.hypot(mx, mz) > 0.001;
+  const speed = Math.max(0, Number(avatarHumanoid.WalkSpeed) || 16);
+  if (moving) {
+    const length = Math.hypot(mx, mz);
+    const targetX = (mx / length) * speed;
+    const targetZ = (mz / length) * speed;
+    const blend = 1 - Math.exp(-15 * step);
+    avatarBody.velocity.x += (targetX - avatarBody.velocity.x) * blend;
+    avatarBody.velocity.z += (targetZ - avatarBody.velocity.z) * blend;
+
     if (avatarHumanoid.AutoRotate !== false) {
       const targetRot = Math.atan2(mx, mz);
-      avatarMesh.rotation.y += (targetRot - avatarMesh.rotation.y) * 0.2;
+      const delta = Math.atan2(
+        Math.sin(targetRot - avatarMesh.rotation.y),
+        Math.cos(targetRot - avatarMesh.rotation.y)
+      );
+      avatarMesh.rotation.y += delta * (1 - Math.exp(-13 * step));
     }
   } else {
-    avatarBody.velocity.x *= 0.85;
-    avatarBody.velocity.z *= 0.85;
+    const brake = Math.exp(-19 * step);
+    avatarBody.velocity.x *= brake;
+    avatarBody.velocity.z *= brake;
   }
 
-  if (keysPressed['Space'] && Math.abs(avatarBody.velocity.y) < 0.5) {
-    avatarBody.velocity.y = avatarHumanoid.JumpPower || 15;
+  // Jump only on a fresh key press while the physics engine reports ground contact.
+  const jumpHeld = !!keysPressed['Space'];
+  const jumpPressed = jumpHeld && !window.__bobloxJumpHeld;
+  window.__bobloxJumpHeld = jumpHeld;
+  if (jumpPressed && Array.isArray(world.contacts)) {
+    const grounded = world.contacts.some(contact =>
+      (contact.bi === avatarBody && contact.ni && contact.ni.y < -0.5) ||
+      (contact.bj === avatarBody && contact.ni && contact.ni.y > 0.5)
+    );
+    if (grounded) {
+      avatarBody.velocity.y = Number(avatarHumanoid.JumpPower) || 15;
+    }
   }
 
   avatarMesh.position.copy(avatarBody.position);
